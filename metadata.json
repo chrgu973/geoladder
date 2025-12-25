@@ -1,0 +1,5 @@
+{
+  "name": "GeoLadder",
+  "description": "A horizontal timeline geography game where two players compete to place countries in the correct order based on population, area, or elevation.",
+  "requestFramePermissions": []
+}
